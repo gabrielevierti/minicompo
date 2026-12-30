@@ -1,0 +1,33 @@
+name: I tried the prototype
+description: Tell us how the test print or the 1:2 scale build went
+title: "Report: "
+body:
+  - type: markdown
+    attributes:
+      value: Thank you! A failed attempt is useful too. If you can, drop two photos below.
+  - type: dropdown
+    id: stage
+    attributes:
+      label: How far did you get?
+      options: ["Test plate (00)", "Front wheel (plates 01-06)", "Whole prototype"]
+    validations: {required: true}
+  - type: input
+    id: printer
+    attributes: {label: "Printer and filament", placeholder: "Bambu Lab P1P, PLA Basic"}
+    validations: {required: true}
+  - type: checkboxes
+    id: fits
+    attributes:
+      label: Which fits worked first time?
+      options:
+        - label: 3 mm rod in the holes
+        - label: M3 screw in the plastic
+        - label: Handle leg
+        - label: Hinge
+        - label: Door in its track
+  - type: textarea
+    id: problems
+    attributes: {label: "What went wrong?", placeholder: "Part name or step number, and what happens"}
+  - type: textarea
+    id: ideas
+    attributes: {label: "What would you change? Photos welcome"}

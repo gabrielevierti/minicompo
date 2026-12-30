@@ -2,6 +2,8 @@
 
 <p align="center"><b>Un monopattino elettrico con la sella che si chiude in una valigia.</b><br>Gusci stampati in 3D, telaio in metallo da barre normali, montaggio con attrezzi di casa.</p>
 
+<p align="center"><a href="https://gabrielevierti.github.io/minicompo/"><b>Guarda la pagina, si apre mentre scorri</b></a> · <a href="README.en.md">English</a></p>
+
 <p align="center"><img src="immagini/prototipo-aperto.jpg" alt="Minicompo aperto" width="49%"> <img src="immagini/prototipo-chiuso.jpg" alt="Minicompo chiuso a valigia" width="49%"></p>
 
 > [!WARNING]
@@ -60,6 +62,15 @@ Dodici combinazioni con gli stessi file, si cambia solo filamento: [scheda color
 | `prototipo-1-2/immagini` | i 67 passi di montaggio |
 | `versione-vera` | stato, costi e misure da prendere |
 | `logo` | logo, scritta e icona |
+| `press-kit` | scheda e immagini per chi vuole parlarne |
+| `index.html`, `en`, `sito` | la pagina, in italiano e in inglese |
+| `strumenti` | i testi della pagina e lo script che la genera |
+
+## Partecipa
+
+Hai stampato il piatto di prova o montato il prototipo? [Racconta com'è andata](https://github.com/gabrielevierti/minicompo/issues/new/choose), anche se è andata male. Le regole sono in [CONTRIBUTING.md](CONTRIBUTING.md), le novità in [CHANGELOG.md](CHANGELOG.md).
+
+Per cambiare la pagina modifica `strumenti/testi.py` e lancia `python3 strumenti/genera_sito.py`.
 
 ## Licenza
 

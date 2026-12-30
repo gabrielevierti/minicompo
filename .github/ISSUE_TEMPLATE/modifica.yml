@@ -1,0 +1,17 @@
+name: "Ho un'idea o una modifica / I have an idea"
+description: Proponi un pezzo nuovo, un accessorio o una modifica
+title: "Idea: "
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: "Cosa vorresti cambiare o aggiungere? / What would you change or add?"}
+    validations: {required: true}
+  - type: dropdown
+    id: dove
+    attributes:
+      label: Dove? / Where?
+      options: ["Colori, sella, dettagli, accessori / Colours, seat, details, accessories", "Telaio, sterzo, freni, blocchi, ruote, batteria / Frame, steering, brakes, locks, wheels, battery", "Prototipo in scala / Scale prototype", "Guida o pagina / Guide or page"]
+    validations: {required: true}
+  - type: textarea
+    id: carico
+    attributes: {label: "Se il pezzo porta peso, come lo hai verificato e cosa succede se cede? / If the part carries load, how did you check it and what happens if it fails?"}

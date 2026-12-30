@@ -1,0 +1,33 @@
+name: Ho provato il prototipo
+description: Racconta com'è andata la stampa di prova o il montaggio in scala 1:2
+title: "Prova: "
+body:
+  - type: markdown
+    attributes:
+      value: Grazie! Anche una prova andata male è utile. Se puoi, trascina qui sotto due foto.
+  - type: dropdown
+    id: punto
+    attributes:
+      label: Fin dove sei arrivato?
+      options: ["Piatto di prova (00)", "Ruota davanti (piatti 01-06)", "Prototipo completo"]
+    validations: {required: true}
+  - type: input
+    id: stampante
+    attributes: {label: "Stampante e filamento", placeholder: "Bambu Lab P1P, PLA Basic avorio"}
+    validations: {required: true}
+  - type: checkboxes
+    id: incastri
+    attributes:
+      label: Quali incastri vanno bene al primo colpo?
+      options:
+        - label: Asta da 3 mm nei fori
+        - label: Vite M3 nella plastica
+        - label: Gamba della maniglia
+        - label: Cerniera
+        - label: Sportello nella guida
+  - type: textarea
+    id: problemi
+    attributes: {label: "Cosa non va?", placeholder: "Nome del pezzo o numero del passo, e cosa succede"}
+  - type: textarea
+    id: idee
+    attributes: {label: "Cosa cambieresti? E le foto"}
