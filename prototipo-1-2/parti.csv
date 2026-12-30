@@ -1,0 +1,43 @@
+file,titolo,quantita,ruolo,materiale,grammi_l_uno,piatto,pareti,riempimento_%,strato_mm
+prova_x1.stl,Prova incastri,1,pannelli e telaio (petrolio),PLA,21,00-prova,4,25,0.2
+guscio_ruota_x2.stl,Guscio ruota,2,scocche (avorio),PLA,101,07-avorio-gusci-ruota,3,15,0.2
+muso_alto_x1.stl,Muso alto,1,scocche (avorio),PLA,82,05-avorio-muso-coda-sportelli,3,15,0.2
+coda_alta_x1.stl,Coda alta,1,scocche (avorio),PLA,81,05-avorio-muso-coda-sportelli,3,15,0.2
+sportello_x2.stl,Sportello,2,scocche (avorio),PLA,12,05-avorio-muso-coda-sportelli,4,40,0.2
+scocca_alta_x1.stl,Scocca alta,1,scocche (avorio),PLA,143,10-avorio-scocca-alta,3,15,0.2
+pancia_x1.stl,Pancia,1,pannelli e telaio (petrolio),PLA,213,09-petrolio-pancia,3,15,0.2
+cuscino_x1.stl,Cuscino,1,pannelli e telaio (petrolio),PLA,39,12-petrolio-sella-barre-pedane,3,8,0.2
+pedana_x2.stl,Pedana,2,pannelli e telaio (petrolio),PLA,8,12-petrolio-sella-barre-pedane,3,20,0.2
+targa_x2.stl,Fondo nome,2,pannelli e telaio (petrolio),PLA,6,12-petrolio-sella-barre-pedane,3,100,0.2
+canna_x1.stl,Canna interna,1,pannelli e telaio (petrolio),PLA,18,12-petrolio-sella-barre-pedane,4,25,0.2
+mezzo_manubrio_destro_x1.stl,Mezzo manubrio destro,1,pannelli e telaio (petrolio),PLA,11,12-petrolio-sella-barre-pedane,5,40,0.2
+mezzo_manubrio_sinistro_x1.stl,Mezzo manubrio sinistro,1,pannelli e telaio (petrolio),PLA,11,12-petrolio-sella-barre-pedane,5,40,0.2
+cavalletto_x2.stl,Cavalletto,2,pannelli e telaio (petrolio),PLA,25,12-petrolio-sella-barre-pedane + 11-petrolio-piantone-testa,3,15,0.2
+piantone_x1.stl,Piantone,1,pannelli e telaio (petrolio),PLA,58,11-petrolio-piantone-testa,3,15,0.2
+testa_x1.stl,Testa manubrio,1,pannelli e telaio (petrolio),PLA,46,11-petrolio-piantone-testa,3,15,0.2
+retro_testa_x1.stl,Retro testa,1,pannelli e telaio (petrolio),PLA,12,11-petrolio-piantone-testa,4,40,0.2
+gamba_sella_x1.stl,Gambe sella,1,pannelli e telaio (petrolio),PLA,31,11-petrolio-piantone-testa,4,25,0.2
+forcella_x2.stl,Forcella,2,pannelli e telaio (petrolio),PLA,28,01-petrolio-telaio-ruote,4,25,0.2
+perno_sterzo_x2.stl,Perno sterzo,2,pannelli e telaio (petrolio),PLA,18,01-petrolio-telaio-ruote,4,30,0.2
+lingua_x2.stl,Lingua sterzo,2,pannelli e telaio (petrolio),PLA,36,01-petrolio-telaio-ruote,5,15,0.2
+guida_lontana_x2.stl,Guida lontana,2,pannelli e telaio (petrolio),PLA,8,02-petrolio-bracci-guide,4,40,0.2
+guida_vicina_x2.stl,Guida vicina,2,pannelli e telaio (petrolio),PLA,17,02-petrolio-bracci-guide,4,40,0.2
+braccio_x2.stl,Braccio ruota,2,pannelli e telaio (petrolio),PLA,11,02-petrolio-bracci-guide,5,40,0.2
+leva_cordino_x2.stl,Leva cordino,2,pannelli e telaio (petrolio),PLA,3,02-petrolio-bracci-guide,5,40,0.2
+coprimozzo_x2.stl,Coprimozzo,2,pannelli e telaio (petrolio),PLA,2,02-petrolio-bracci-guide,4,40,0.2
+mezzaluna_x1.stl,Mezzaluna,1,pannelli e telaio (petrolio),PLA,4,02-petrolio-bracci-guide,5,60,0.2
+ponte_x1.stl,Ponte,1,dettagli (arancio),PLA,44,08-arancio-ponte,3,20,0.2
+piastra_muso_x1.stl,Piastra muso,1,dettagli (arancio),PLA,41,06-arancio-piastre,4,25,0.2
+piastra_coda_x1.stl,Piastra coda,1,dettagli (arancio),PLA,26,06-arancio-piastre,4,25,0.2
+mozzo_x2.stl,Mozzo,2,dettagli (arancio),PLA,32,03-arancio-ruote-comandi,4,20,0.2
+sblocco_x2.stl,Sblocco ruota,2,dettagli (arancio),PLA,6,03-arancio-ruote-comandi,5,40,0.2
+maniglia_x1.stl,Maniglia,1,dettagli (arancio),PLA,6,03-arancio-ruote-comandi,5,60,0.2
+bottone_altezza_x1.stl,Bottone altezza,1,dettagli (arancio),PLA,2,03-arancio-ruote-comandi,4,100,0.2
+pomello_manubrio_x1.stl,Pomello manubrio,1,dettagli (arancio),PLA,2,03-arancio-ruote-comandi,4,40,0.2
+manopola_muso_x1.stl,Manopola piantone,1,dettagli (arancio),PLA,4,03-arancio-ruote-comandi,5,60,0.2
+manopola_sella_x1.stl,Manopola sella,1,dettagli (arancio),PLA,2,03-arancio-ruote-comandi,5,60,0.2
+gomma_x2.stl,Gomma,2,gomme (nero),TPU,30,04-nero-tpu-gomme,4,25,0.2
+manopola_x2.stl,Manopola,2,gomme (nero),TPU,3,04-nero-tpu-gomme,3,25,0.2
+luce_piana_x1.stl,Luce piana,1,luce (bianco),PLA,1,13-bianco-luce,3,100,0.2
+luce_angolo_x2.stl,Luce angolo,2,luce (ambra),PLA,1,14-ambra-luci,3,100,0.2
+luce_coda_x1.stl,Luce coda,1,luce (rosso),PLA,1,15-rosso-luce,3,100,0.2
